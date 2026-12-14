@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lançador do ARA 402 Lastro: compila e roda a partir do código-fonte local.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ARA402_ROOT="$ROOT"
+ARA402_CWD="$PWD"
+export ARA402_ROOT ARA402_CWD
+cd "$ROOT"
+exec go run . "$@"
