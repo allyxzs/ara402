@@ -1,48 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Gráfico do ARA 402 Lastro">
-<rect width="820" height="460" fill="#2e241a"/>
-<rect x="0" y="0" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="46" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="92" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="138" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="184" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="230" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="276" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="322" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="368" width="820" height="2" fill="#241b12"/>
-<rect x="0" y="414" width="820" height="2" fill="#241b12"/>
-<text x="48" y="58" font-family="Georgia, serif" font-size="30" fill="#e8dcc4">ARA 402 · Lastro</text>
-<text x="48" y="88" font-family="Georgia, serif" font-size="16" fill="#c9b48c">O peso de cada dependência, conferido no porão — 23 dependências, 17 nomes únicos</text>
-<text x="48" y="138" font-family="monospace" font-size="15" fill="#e8dcc4">cargo</text>
-<rect x="250" y="122" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="122" width="129" height="20" fill="#8a5a2b"/>
-<text x="692" y="138" font-family="monospace" font-size="15" fill="#e8dcc4">3</text>
-<text x="48" y="176" font-family="monospace" font-size="15" fill="#e8dcc4">go</text>
-<rect x="250" y="160" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="160" width="129" height="20" fill="#3e6b7a"/>
-<text x="692" y="176" font-family="monospace" font-size="15" fill="#e8dcc4">3</text>
-<text x="48" y="214" font-family="monospace" font-size="15" fill="#e8dcc4">npm</text>
-<rect x="250" y="198" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="198" width="344" height="20" fill="#b5533c"/>
-<text x="692" y="214" font-family="monospace" font-size="15" fill="#e8dcc4">8</text>
-<text x="48" y="252" font-family="monospace" font-size="15" fill="#e8dcc4">pip</text>
-<rect x="250" y="236" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="236" width="387" height="20" fill="#4a7a5b"/>
-<text x="692" y="252" font-family="monospace" font-size="15" fill="#e8dcc4">9</text>
-<text x="48" y="290" font-family="monospace" font-size="15" fill="#e8dcc4">duplicadas</text>
-<rect x="250" y="274" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="274" width="86" height="20" fill="#7a3b2e"/>
-<text x="692" y="290" font-family="monospace" font-size="15" fill="#e8dcc4">2</text>
-<text x="48" y="328" font-family="monospace" font-size="15" fill="#e8dcc4">divergências</text>
-<rect x="250" y="312" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="312" width="86" height="20" fill="#a03d2d"/>
-<text x="692" y="328" font-family="monospace" font-size="15" fill="#e8dcc4">2</text>
-<text x="48" y="366" font-family="monospace" font-size="15" fill="#e8dcc4">sem pin</text>
-<rect x="250" y="350" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="350" width="430" height="20" fill="#c08a3e"/>
-<text x="692" y="366" font-family="monospace" font-size="15" fill="#e8dcc4">10</text>
-<text x="48" y="404" font-family="monospace" font-size="15" fill="#e8dcc4">sem uso aparente</text>
-<rect x="250" y="388" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
-<rect x="250" y="388" width="430" height="20" fill="#5d6b73"/>
-<text x="692" y="404" font-family="monospace" font-size="15" fill="#e8dcc4">10</text>
-<text x="48" y="442" font-family="monospace" font-size="13" fill="#a68f66">gerado pelo comando grafico a partir de examples/ · auditoria offline, sem rede</text>
+<rect width="820" height="460" fill="#22332a"/>
+<rect x="30" y="22" width="760" height="416" fill="#f6efdb" stroke="#cbbd97"/>
+<line x1="30" y1="50" x2="790" y2="50" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="78" x2="790" y2="78" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="106" x2="790" y2="106" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="134" x2="790" y2="134" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="162" x2="790" y2="162" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="190" x2="790" y2="190" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="218" x2="790" y2="218" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="246" x2="790" y2="246" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="274" x2="790" y2="274" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="302" x2="790" y2="302" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="330" x2="790" y2="330" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="358" x2="790" y2="358" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="386" x2="790" y2="386" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<line x1="30" y1="414" x2="790" y2="414" stroke="#8fa8c4" stroke-opacity="0.28"/>
+<circle cx="52" cy="64" r="8" fill="#22332a" stroke="#a08c5f"/>
+<circle cx="52" cy="148" r="8" fill="#22332a" stroke="#a08c5f"/>
+<circle cx="52" cy="232" r="8" fill="#22332a" stroke="#a08c5f"/>
+<circle cx="52" cy="316" r="8" fill="#22332a" stroke="#a08c5f"/>
+<circle cx="52" cy="400" r="8" fill="#22332a" stroke="#a08c5f"/>
+<line x1="86" y1="22" x2="86" y2="438" stroke="#9c3226" stroke-opacity="0.55"/>
+<line x1="90" y1="22" x2="90" y2="438" stroke="#9c3226" stroke-opacity="0.35"/>
+<text x="112" y="66" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#5c4630">ALFÂNDEGA DO PORTO · FORMULÁRIO Nº 402-A</text>
+<text x="112" y="106" font-family="Georgia, serif" font-size="38" letter-spacing="6" fill="#2a2118">LASTRO</text>
+<text x="112" y="132" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#5c4630">O peso de cada dependência, conferido no porão — 23 dependências, 17 nomes únicos</text>
+<line x1="112" y1="146" x2="758" y2="146" stroke="#5c4630" stroke-width="2"/>
+<line x1="112" y1="150" x2="758" y2="150" stroke="#5c4630"/>
+<text x="112" y="170" font-family="Courier New, monospace" font-size="15" fill="#2a2118">cargo</text>
+<line x1="292" y1="166" x2="712" y2="166" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="159" width="90" height="11" fill="#8a5a2b" fill-opacity="0.85"/>
+<text x="724" y="170" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">3</text>
+<text x="112" y="197" font-family="Courier New, monospace" font-size="15" fill="#2a2118">go</text>
+<line x1="292" y1="193" x2="712" y2="193" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="186" width="90" height="11" fill="#3e6b7a" fill-opacity="0.85"/>
+<text x="724" y="197" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">3</text>
+<text x="112" y="224" font-family="Courier New, monospace" font-size="15" fill="#2a2118">npm</text>
+<line x1="292" y1="220" x2="712" y2="220" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="213" width="240" height="11" fill="#9c4a34" fill-opacity="0.85"/>
+<text x="724" y="224" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">8</text>
+<text x="112" y="251" font-family="Courier New, monospace" font-size="15" fill="#2a2118">pip</text>
+<line x1="292" y1="247" x2="712" y2="247" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="240" width="270" height="11" fill="#476b52" fill-opacity="0.85"/>
+<text x="724" y="251" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">9</text>
+<text x="112" y="278" font-family="Courier New, monospace" font-size="15" fill="#2a2118">duplicadas</text>
+<line x1="292" y1="274" x2="712" y2="274" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="267" width="60" height="11" fill="#7a3b2e" fill-opacity="0.85"/>
+<text x="724" y="278" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">2</text>
+<text x="112" y="305" font-family="Courier New, monospace" font-size="15" fill="#2a2118">divergências</text>
+<line x1="292" y1="301" x2="712" y2="301" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="294" width="60" height="11" fill="#9c3226" fill-opacity="0.85"/>
+<text x="724" y="305" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">2</text>
+<text x="112" y="332" font-family="Courier New, monospace" font-size="15" fill="#2a2118">sem pin</text>
+<line x1="292" y1="328" x2="712" y2="328" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="321" width="300" height="11" fill="#b07d2e" fill-opacity="0.85"/>
+<text x="724" y="332" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">10</text>
+<text x="112" y="359" font-family="Courier New, monospace" font-size="15" fill="#2a2118">sem uso aparente</text>
+<line x1="292" y1="355" x2="712" y2="355" stroke="#9a855e" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="400" y="348" width="300" height="11" fill="#5d6b73" fill-opacity="0.85"/>
+<text x="724" y="359" font-family="Courier New, monospace" font-weight="bold" font-size="16" fill="#2a2118">10</text>
+<g transform="rotate(-5 656 396)" opacity="0.88">
+<rect x="552" y="374" width="208" height="44" fill="none" stroke="#274b73" stroke-width="3"/>
+<rect x="559" y="381" width="194" height="30" fill="none" stroke="#274b73" stroke-width="1.5"/>
+<text x="656" y="402" text-anchor="middle" font-family="Courier New, monospace" font-weight="bold" font-size="21" letter-spacing="4" fill="#274b73">CONFERIDO</text>
+</g>
+<text x="112" y="404" font-family="Courier New, monospace" font-size="13" fill="#5c4630">gerado pelo comando grafico · examples/ · offline</text>
 </svg>
