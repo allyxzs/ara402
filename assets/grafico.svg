@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Gráfico do ARA 402 Lastro">
+<rect width="820" height="460" fill="#2e241a"/>
+<rect x="0" y="0" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="46" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="92" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="138" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="184" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="230" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="276" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="322" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="368" width="820" height="2" fill="#241b12"/>
+<rect x="0" y="414" width="820" height="2" fill="#241b12"/>
+<text x="48" y="58" font-family="Georgia, serif" font-size="30" fill="#e8dcc4">ARA 402 · Lastro</text>
+<text x="48" y="88" font-family="Georgia, serif" font-size="16" fill="#c9b48c">O peso de cada dependência, conferido no porão — 23 dependências, 17 nomes únicos</text>
+<text x="48" y="138" font-family="monospace" font-size="15" fill="#e8dcc4">cargo</text>
+<rect x="250" y="122" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="122" width="129" height="20" fill="#8a5a2b"/>
+<text x="692" y="138" font-family="monospace" font-size="15" fill="#e8dcc4">3</text>
+<text x="48" y="176" font-family="monospace" font-size="15" fill="#e8dcc4">go</text>
+<rect x="250" y="160" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="160" width="129" height="20" fill="#3e6b7a"/>
+<text x="692" y="176" font-family="monospace" font-size="15" fill="#e8dcc4">3</text>
+<text x="48" y="214" font-family="monospace" font-size="15" fill="#e8dcc4">npm</text>
+<rect x="250" y="198" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="198" width="344" height="20" fill="#b5533c"/>
+<text x="692" y="214" font-family="monospace" font-size="15" fill="#e8dcc4">8</text>
+<text x="48" y="252" font-family="monospace" font-size="15" fill="#e8dcc4">pip</text>
+<rect x="250" y="236" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="236" width="387" height="20" fill="#4a7a5b"/>
+<text x="692" y="252" font-family="monospace" font-size="15" fill="#e8dcc4">9</text>
+<text x="48" y="290" font-family="monospace" font-size="15" fill="#e8dcc4">duplicadas</text>
+<rect x="250" y="274" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="274" width="86" height="20" fill="#7a3b2e"/>
+<text x="692" y="290" font-family="monospace" font-size="15" fill="#e8dcc4">2</text>
+<text x="48" y="328" font-family="monospace" font-size="15" fill="#e8dcc4">divergências</text>
+<rect x="250" y="312" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="312" width="86" height="20" fill="#a03d2d"/>
+<text x="692" y="328" font-family="monospace" font-size="15" fill="#e8dcc4">2</text>
+<text x="48" y="366" font-family="monospace" font-size="15" fill="#e8dcc4">sem pin</text>
+<rect x="250" y="350" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="350" width="430" height="20" fill="#c08a3e"/>
+<text x="692" y="366" font-family="monospace" font-size="15" fill="#e8dcc4">10</text>
+<text x="48" y="404" font-family="monospace" font-size="15" fill="#e8dcc4">sem uso aparente</text>
+<rect x="250" y="388" width="430" height="20" fill="#1d150e" stroke="#57452e"/>
+<rect x="250" y="388" width="430" height="20" fill="#5d6b73"/>
+<text x="692" y="404" font-family="monospace" font-size="15" fill="#e8dcc4">10</text>
+<text x="48" y="442" font-family="monospace" font-size="13" fill="#a68f66">gerado pelo comando grafico a partir de examples/ · auditoria offline, sem rede</text>
+</svg>

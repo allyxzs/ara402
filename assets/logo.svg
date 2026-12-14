@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Logo do ARA 402 Lastro">
+  <rect width="220" height="220" rx="18" fill="#2e241a"/>
+  <rect x="14" y="14" width="192" height="192" rx="10" fill="none" stroke="#8a6b42" stroke-width="3"/>
+  <!-- casco -->
+  <path d="M34 128 L186 128 L168 168 L54 168 Z" fill="#4a3a28" stroke="#c9b48c" stroke-width="3"/>
+  <line x1="40" y1="142" x2="180" y2="142" stroke="#c9b48c" stroke-width="2"/>
+  <!-- caixotes no porão -->
+  <rect x="58" y="88" width="38" height="38" fill="#8a5a2b" stroke="#2e241a" stroke-width="3"/>
+  <rect x="102" y="88" width="38" height="38" fill="#a06a35" stroke="#2e241a" stroke-width="3"/>
+  <rect x="80" y="52" width="38" height="38" fill="#b5533c" stroke="#2e241a" stroke-width="3"/>
+  <path d="M58 88 L96 126 M96 88 L58 126" stroke="#2e241a" stroke-width="2"/>
+  <path d="M102 88 L140 126 M140 88 L102 126" stroke="#2e241a" stroke-width="2"/>
+  <!-- lastro -->
+  <circle cx="74" cy="186" r="9" fill="#6d7478" stroke="#191d1f" stroke-width="2"/>
+  <circle cx="110" cy="190" r="11" fill="#868e93" stroke="#191d1f" stroke-width="2"/>
+  <circle cx="146" cy="186" r="9" fill="#6d7478" stroke="#191d1f" stroke-width="2"/>
+  <text x="110" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="17" letter-spacing="3" fill="#e8dcc4">402</text>
+</svg>
