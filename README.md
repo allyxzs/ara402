@@ -23,6 +23,22 @@ nuvem.
 
 ![Gráfico gerado pelo próprio código](assets/grafico.svg)
 
+## A interface: um manifesto de alfândega
+
+A página local não é um painel genérico: é a **folha do manifesto de carga**
+sobre o mata-borrão verde da mesa da alfândega — papel pautado com furos de
+fichário, margem vermelha dupla e anel de xícara de café. No topo, os campos
+do formulário (navio/pasta, manifestos a bordo, código lido, porto de
+conferência) são preenchidos à máquina de escrever, e uma **balança de
+ponteiro** marca o peso total da carga em dependências. Os totais são
+escriturados como livro-caixa e cada achado vira um item do **romaneio**, com
+linha de pontilhado ligando a mercadoria ao seu peso (versão, contagem ou
+licença). Ao fim da conferência, a folha recebe **carimbos rotacionados**
+conforme o que foi encontrado: `CONFERIDO` em azul, `DIVERGÊNCIA` em vermelho
+quando há versões em conflito e `SEM LASTRO` em ocre para as amarrações
+frouxas sem pin. Tipografia serifada de documento com mono de máquina de
+escrever, só pilhas do sistema — nenhum CDN, fonte ou imagem externa.
+
 ## Privacidade, sem letra miúda
 
 - **Sem rede.** O programa não faz nenhuma requisição externa: não consulta
@@ -85,7 +101,7 @@ Requer Go 1.22 ou mais novo. Nada para instalar além disso.
 ./bin/ara402 scan /caminho/para/o/projeto
 ./bin/ara402 scan ../outro-projeto        # caminho relativo também funciona
 
-# Interface web local (manifesto de carga no porão)
+# Interface web local (folha de manifesto de alfândega, com balança e carimbos)
 ./bin/ara402 serve                        # http://127.0.0.1:4020
 
 # Regenera assets/grafico.svg a partir da demo
@@ -203,7 +219,7 @@ ara402/
 ├── main.go                 CLI: demo, scan, serve, grafico, help
 ├── auditor.go              parsers, detecções e heurística de uso
 ├── server.go               servidor HTTP local e API JSON
-├── ui.go                   interface do manifesto de carga (embutida)
+├── ui.go                   folha de alfândega embutida (balança, romaneio, carimbos)
 ├── grafico.go              geração determinística de assets/grafico.svg
 ├── auditor_test.go         16 testes
 ├── go.mod                  módulo sem nenhuma dependência externa
@@ -216,7 +232,8 @@ ara402/
 
 O `demo.gif` e o `print.png` (820×460) são gerados por
 `python3 tools/make_gifs.py`, que executa a demo de verdade e desenha as
-linhas reais sobre a folha do manifesto.
+linhas reais sobre a folha pautada — o ponteiro da balança sobe até o total
+real e os três carimbos descem um a um, com as contagens reais da demo.
 
 ## Limitações honestas
 
